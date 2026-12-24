@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Windows user files
+*.lnk
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Build output
+dist/
+build/
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+
+# Debug files
+*.stackdump
